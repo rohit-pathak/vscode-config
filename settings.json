@@ -7,11 +7,20 @@
         "editor.tabSize": 2
     },
     "[html]": {
-        "editor.tabSize": 2
+        "editor.tabSize": 2,
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
     },
     "[css]": {
         "editor.tabSize": 2
     },
+    "[scss]": {
+        "editor.tabSize": 2,
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "python.analysis.typeCheckingMode": "standard",
     "github.copilot.enable": {
         "*": false,
         "plaintext": false,
@@ -26,7 +35,7 @@
         "source.organizeImports": "explicit"
     },
     "explorer.openEditors.sortOrder": "alphabetical",
-    "explorer.openEditors.visible": 20,
+    "explorer.openEditors.visible": 0,
     "files.autoSave": "onFocusChange",
     "editor.minimap.enabled": false,
     "window.zoomLevel": 1,
@@ -95,5 +104,10 @@
     "workbench.colorTheme": "Gruvbox Dark Soft",
     "workbench.editor.empty.hint": "hidden",
     "window.density.layout": "compact",
-    "workbench.activityBar.location": "hidden"
+    "workbench.activityBar.location": "hidden",
+    "workbench.sideBar.location": "right",
+    "workbench.panel.alignment": "center",
+    "workbench.startupEditor": "none",
+    "window.commandCenter": false,
+    "chat.titleBar.openInAgentsWindow.enabled": false
 }
