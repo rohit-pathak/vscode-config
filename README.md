@@ -28,7 +28,8 @@ change the shared setup, edit the files here, commit, and re-run `install.sh`.
 Not installed by the script. Install them yourself:
 
 - **Vim** (`vscodevim.vim`): the `vim.*` settings
-- **Nord** (`arcticicestudio.nord-visual-studio-code`): `workbench.colorTheme`
+- **Gruvbox** (`jdinhlife.gruvbox`): `workbench.colorTheme`
+- **Prettier** (`esbenp.prettier-vscode`): the HTML and SCSS formatter
 
 Without them VS Code ignores those settings and uses the default theme.
 
